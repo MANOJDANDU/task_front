@@ -54,6 +54,7 @@ const Home = () => {
     }, []);
 
     return (
+        <>
         <div className="task-container">
             <form className="filter-form" onSubmit={handleSearch}>
                 <input
@@ -86,7 +87,8 @@ const Home = () => {
                 />
                 <button type="submit">Search</button>
             </form>
-
+        </div>
+        <div className="task-container">
             {loading ? (
                 <div className="loading-wrapper">
                     <div className="loading-bar"></div>
@@ -121,6 +123,7 @@ const Home = () => {
                 ))
             )}
         </div>
+        </>
     );
 };
 
